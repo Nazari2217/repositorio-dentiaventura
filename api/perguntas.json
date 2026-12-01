@@ -1,0 +1,44 @@
+[
+  {
+    "pergunta": "Qual destes lanches é melhor para os seus dentes?",
+    "alternativas": ["🍎 Maçã", "🍬 Bala mole", "🥤 Refrigerante"],
+    "respostaCorreta": 0,
+    "explicacao": "Frutas são uma opção mais saudável para os dentes."
+  },
+  {
+    "pergunta": "Quando devemos escovar os dentes?",
+    "alternativas": ["Só quando doer", "Depois de comer e antes de dormir", "Uma vez por semana"],
+    "respostaCorreta": 1,
+    "explicacao": "Escovar todos os dias ajuda a remover restos de comida e proteger os dentes."
+  },
+  {
+    "pergunta": "O que usamos para limpar os dentes?",
+    "alternativas": ["Escova e pasta de dentes", "Apenas água", "Uma toalha"],
+    "respostaCorreta": 0,
+    "explicacao": "A escova e a pasta ajudam na higiene dos dentes."
+  },
+  {
+    "pergunta": "Quanto tempo dura a escovação guiada?",
+    "alternativas": ["30 segundos", "1 minuto", "2 minutos"],
+    "respostaCorreta": 2,
+    "explicacao": "A escovação guiada do DentiAventura dura 2 minutos."
+  },
+  {
+    "pergunta": "Também devemos limpar a língua?",
+    "alternativas": ["Sim", "Não", "Somente uma vez por mês"],
+    "respostaCorreta": 0,
+    "explicacao": "A língua também faz parte da higiene da boca."
+  },
+  {
+    "pergunta": "De quanto em quanto tempo devemos trocar a escova de dentes?",
+    "alternativas": ["A cada 3 meses", "Nunca", "Todo dia"],
+    "respostaCorreta": 0,
+    "explicacao": "Com o tempo as cerdas se desgastam e limpam pior. Troque a escova a cada 3 meses."
+  },
+  {
+    "pergunta": "Quem ajuda a cuidar dos nossos dentes além da escova?",
+    "alternativas": ["O dentista", "O ventilador", "O sapato"],
+    "respostaCorreta": 0,
+    "explicacao": "Ir ao dentista regularmente ajuda a descobrir problemas cedo."
+  }
+]
